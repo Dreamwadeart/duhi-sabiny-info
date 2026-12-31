@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+:root{color:#3f2a28;background:#fcf7f3;font:17px/1.65 "Segoe UI",Arial,sans-serif;--accent:#88462f;--border:#e9d8d0}
+body{max-width:1130px;margin:auto;padding:0 clamp(20px,5vw,70px);overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+header,footer,.brand{display:flex;flex-wrap:wrap;align-items:center;gap:12px 25px}
+header,footer{font-size:.87rem;padding:24px 0}
+header{border-bottom:1px solid var(--border);justify-content:space-between}
+.brand{font:600 1.35rem Georgia,serif;text-decoration:none;gap:10px;color:#522e25}
+.brand svg{height:36px;width:32px;color:var(--accent)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.13;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.65rem,6.1vw,4.8rem)}
+h2{font-size:clamp(1.7rem,3vw,2.1rem)}
+p{color:#604c47;margin:.8rem 0 0}
+.label{text-transform:uppercase;letter-spacing:.17em;font-size:.73rem;font-weight:650;color:var(--accent);margin:0 0 16px}
+.lead{font-size:clamp(1.05rem,2vw,1.22rem);max-width:34em;line-height:1.55;margin-top:22px}
+.hero,.features{display:grid;align-items:center;grid-template-columns:1.5fr 1fr;gap:8%;padding:65px 0}
+.more{display:inline-block;margin-top:25px;padding:12px 20px;background:#84432e;border-radius:26px;color:white;font-size:.92rem;font-weight:500;text-decoration:none}
+.more:hover{background:#693321}
+.more span{margin-left:7px}
+.bottle{width:100%;max-width:320px;justify-self:center}
+.features{border-top:1px solid var(--border);grid-template-columns:1fr 1fr;align-items:baseline;padding:45px 0}
+.sync{background:#f5e7df;padding:clamp(25px,4vw,47px);border-radius:24px;margin-bottom:50px}
+.sync p{max-width:47em}
+.sync a{display:inline-block;margin-top:18px}
+.policy{max-width:770px;margin:60px auto}
+.policy h1{font-size:clamp(1.55rem,4.9vw,3rem)}
+.policy h2{margin-top:42px}
+footer{border-top:1px solid var(--border);padding:30px 0 46px}
+footer span{margin-right:auto}
+@media(max-width:700px){
+  header{gap:9px 18px;padding:17px 0}
+  .hero,.features{grid-template-columns:1fr;gap:27px;padding:34px 0}
+  .bottle{max-width:184px}
+  .more{padding:10px 15px;font-size:.89rem}
+  footer{flex-direction:column;align-items:flex-start}
+  .policy{margin:38px auto}
+  .policy h2{font-size:1.52rem}
+}
+@media(max-width:355px){.policy h1{font-size:1.3rem}.more{font-size:.8rem}}
